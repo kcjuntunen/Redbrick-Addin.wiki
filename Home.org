@@ -40,10 +40,10 @@ The partnumber just under the green checkmark is also copy-clickable.
 * Troubleshooting
 If it quits refreshing for some reason, hit the refresh icon. That usually fixes it. I'm working on it.
 In the worst case, 
-1. Go to =Tools= 🢚 =Addins...=.
+1. Go to =Tools= → =Addins...=.
 2. Uncheck the Redbrick.
 3. Click =OK=.
-4. Go to =Tools= 🢚 =Addins...=.
+4. Go to =Tools= → =Addins...=.
 5. Re-check the Redbrick.
 6. Click =OK=.
 
