@@ -37,6 +37,17 @@ Currently copy-clickable fields include:
 - =Edge Right (W)=
 
 The partnumber just under the green checkmark is also copy-clickable.
+* Troubleshooting
+If it quits refreshing for some reason, hit the refresh icon. That usually fixes it. I'm working on it.
+In the worst case, 
+1. Go to =Tools= 🢚 =Addins...=.
+2. Uncheck the Redbrick.
+3. Click =OK=.
+4. Go to =Tools= 🢚 =Addins...=.
+5. Re-check the Redbrick.
+6. Click =OK=.
+
+You're probably all set now.
 * Footnotes
 
-[fn:1] The Redbrick is now aware of whether a part is primary or not. This functionality is based on the part's file location. If a part is not primary, its properties can be set in the Redbrick, but they won't carry all the way through to the Cutlist DB.
+ ¹The Redbrick is now aware of whether a part is primary or not. This functionality is based on the part's file location. If a part is not primary, its properties can be set in the Redbrick, but they won't carry all the way through to the Cutlist DB.
