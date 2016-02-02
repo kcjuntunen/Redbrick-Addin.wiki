@@ -3,7 +3,7 @@
 1. Select the part to be inserted.
 2. Set the =Quantity= spinner appropriately.
 3. Click =Insert Into Cutlist=.
-   If this part exists in the database, but is now in a new location, Mr Redbrick will ask if you want to make this new part a primary part[fn:1].
+   If this part exists in the database, but is now in a new location, Mr Redbrick will ask if you want to make this new part a primary part[[https://github.com/kcjuntunen/Redbrick-Addin/wiki/Home/_edit#footnotes][1]].
 4. When Mr Redbrick asks whether you want to add the part to an existing cutlist, say "Yes".
 5. Mr Redbrick will guess (based on the last cutlist you were fooling around with) just which existing cutlist you want to insert into. All the fields on the window will be populated from existing cutlist data. If you like what's in there, leave it. If not, pick a different cutlist. I don't care. You can even change the automatically populated fields if you want them changed.
 6. Click =Add=.
