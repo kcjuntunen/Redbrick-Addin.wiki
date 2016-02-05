@@ -1,3 +1,6 @@
+* Usage
+1. Click on stuff, edit fields, make selections.
+2. Click the green check. There is no property writing, cutlist updating, /&c/. until the you click the green check.
 * Inserting into the cutlist DB
 For reasons in the footnotes, don't create cutlists from models in the development directory. The world won't end, but it would be mildly annoying later.
 ** From the model view to an existing cutlist
